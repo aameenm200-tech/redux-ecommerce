@@ -40,8 +40,8 @@ function Footer() {
         <div className="col-lg-3">
           <h3>Contact Us</h3>
           <div className='d-flex'>
-            <input type="email" class="form-control w-75" id="" placeholder="Email"></input>
-            <button type="submit" class="btn btn-success mx-2">send</button>
+            <input type="email" className="form-control w-75" id="" placeholder="Email"></input>
+            <button type="submit" className="btn btn-success mx-2">send</button>
           </div>
           <div className='my-3 '>
             <div className='hstack gap-4'>

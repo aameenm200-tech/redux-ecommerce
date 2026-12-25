@@ -106,5 +106,4 @@ confirmButtonText:"OK"
     </>
   )
 }
-l
 export default Cart
